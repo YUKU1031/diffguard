@@ -883,7 +883,8 @@ document.querySelectorAll('form[data-waitlist]').forEach(form => {
         }
       } catch (_) {}
     }
-    btn.textContent = 'Added to waitlist ✓';
+    btn.disabled = false;
+    btn.textContent = 'Failed — please retry';
   });
 });
 </script>
